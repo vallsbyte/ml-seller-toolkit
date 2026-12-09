@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧰 ml-seller-toolkit
+# ml-seller-toolkit
 
 ```
 $ ls ~/toolkit
@@ -22,12 +22,12 @@ ml-catalog-bot/     ml-sgp-bridge/         fechar-guia-ponto/
 
 | módulo | tipo | o que faz |
 |---|---|---|
-| 🔎 **ml-sku-extractor** | extensão | cola um texto qualquer e extrai todos os SKUs/IDs de anúncio (`#XXXXXXXX`) |
-| ↩️ **ml-reversa-autofill** | extensão | preenche autorizações de logística reversa a partir dos dados da reclamação |
-| 💲 **ml-abrir-precos** | extensão | abre em abas todos os links "Alterar preço" da página para editar em lote |
-| 🗂️ **ml-catalog-bot** | bot | recusa em massa correspondências de catálogo indevidas nos anúncios |
-| 🔗 **ml-sgp-bridge** | bot | captura os dados do cliente da venda e cola no sistema de gestão (SGP) |
-| ⌨️ **fechar-guia-ponto** | extensão | aperta `.` e fecha a aba, ignorando campos de texto (atalho de produtividade) |
+| **ml-sku-extractor** | extensão | cola um texto qualquer e extrai todos os SKUs/IDs de anúncio (`#XXXXXXXX`) |
+| **ml-reversa-autofill** | extensão | preenche autorizações de logística reversa a partir dos dados da reclamação |
+| **ml-abrir-precos** | extensão | abre em abas todos os links "Alterar preço" da página para editar em lote |
+| **ml-catalog-bot** | bot | recusa em massa correspondências de catálogo indevidas nos anúncios |
+| **ml-sgp-bridge** | bot | captura os dados do cliente da venda e cola no sistema de gestão (SGP) |
+| **fechar-guia-ponto** | extensão | aperta `.` e fecha a aba, ignorando campos de texto (atalho de produtividade) |
 
 ## `> filosofia`
 
@@ -43,4 +43,4 @@ As ferramentas são pequenas, isoladas e de propósito único. Cada uma resolve 
 
 ---
 
-<sub>🔒 vitrine · código privado porque é ferramenta interna de operação.</sub>
+<sub>vitrine · código privado porque é ferramenta interna de operação.</sub>
